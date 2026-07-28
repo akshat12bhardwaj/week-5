@@ -47,10 +47,21 @@ A modern hero section built with GSAP featuring smooth entrance animations, stag
 
 ### Project 3 – Timeline Animations *(Coming Soon)*
 
-A project demonstrating how multiple animations can be coordinated to create smooth, sequential motion.
+Implemented a GSAP timeline-based landing page animation to create a smooth and coordinated entrance sequence. Built a hero-style layout where the navigation bar, heading, paragraph, button, cards, and footer animate in a structured order using a single timeline. Enhanced the cards section with staggered animations for a polished and engaging user experience.
 
-**Status:** 🚧 Coming Soon
+### Concepts Practiced
 
+- GSAP `timeline()`
+- Chaining animations
+- Sequential animation flow
+- `gsap.from()`
+- `gsap.fromTo()`
+- Timeline organization
+- Animation sequencing
+- `duration` and `ease`
+- Stagger animations (`stagger.each`, `stagger.from`)
+- Hero section entrance animations
+- Element transforms (`x`, `y`, `scale`, `opacity`)
 
 
 ### Project 4 – Scroll Reveal Effects *(Coming Soon)*
