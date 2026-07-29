@@ -26,7 +26,7 @@ A beginner-friendly project focused on learning the core GSAP animation methods 
 
 
 
-### Project 2 – Animated Hero Section *(Coming Soon)*
+### Project 2 – Animated Hero Section 
 
 A modern hero section built with GSAP featuring smooth entrance animations, staggered effects, and sequential section reveals to create an engaging and polished landing page experience.
 
