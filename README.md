@@ -66,9 +66,22 @@ Implemented a GSAP timeline-based landing page animation to create a smooth and 
 
 ### Project 4 – Scroll Reveal Effects *(Coming Soon)*
 
-A responsive webpage showcasing animations that are triggered as users scroll through different sections.
+A modern, responsive landing page featuring smooth GSAP entrance animations. The project focuses on creating a polished first-load experience by animating the navbar, hero section, feature cards, and call-to-action in a coordinated sequence using a GSAP timeline.
 
-**Status:** 🚧 Coming Soon
+## Concepts Practiced
+
+- GSAP `timeline()`
+- `gsap.from()`
+- Sequential animations
+- Staggered animations
+- Easing functions
+- Scale, opacity, and position animations
+- Responsive layout with Flexbox and CSS Grid
+- CSS Variables and `clamp()`
+- Semantic color system
+- Component-based page structure
+- Landing page UI design
+- Animation timing and visual hierarchy
 
 
 
