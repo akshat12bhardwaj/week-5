@@ -87,7 +87,42 @@ A modern, responsive landing page featuring smooth GSAP entrance animations. The
 
 ### Project 5 – Animated Landing Page 
 
+A modern, fully responsive travel landing page built with **HTML**, **CSS**, **JavaScript**, and **GSAP**. The project features smooth page-load animations, scroll-triggered reveal effects, a responsive navigation system with a mobile hamburger menu and desktop navigation, and an engaging user experience designed for a travel brand.
 
+
+
+### Concepts Practiced
+
+- Semantic HTML Structure
+- Responsive Web Design (Mobile First)
+- CSS Flexbox
+- CSS Grid
+- CSS Variables
+- Fluid Spacing with Utopia
+- Media Queries
+- Background Images
+- CSS Transitions
+- Responsive Navigation (Mobile & Desktop)
+- Mobile Hamburger Menu
+- DOM Manipulation
+- Event Listeners
+- Class Toggling
+- GSAP Basics
+- GSAP Timelines
+- GSAP `from()`
+- GSAP `fromTo()`
+- GSAP Stagger Animations
+- GSAP ScrollTrigger
+- Scroll Reveal Effects
+- Animation Sequencing
+- Interactive UI Design
+- Landing Page Design Principles
+- Section-Based Layout Design
+- Image Gallery Layout
+- Testimonial Cards
+- Call-to-Action Section
+- Footer Layout
+- Responsive Animation Workflow
 
 
 ## Learning Outcome
