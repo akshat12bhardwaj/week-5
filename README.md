@@ -68,7 +68,7 @@ Implemented a GSAP timeline-based landing page animation to create a smooth and 
 
 A modern, responsive landing page featuring smooth GSAP entrance animations. The project focuses on creating a polished first-load experience by animating the navbar, hero section, feature cards, and call-to-action in a coordinated sequence using a GSAP timeline.
 
-## Concepts Practiced
+### Concepts Practiced
 
 - GSAP `timeline()`
 - `gsap.from()`
@@ -85,11 +85,8 @@ A modern, responsive landing page featuring smooth GSAP entrance animations. The
 
 
 
-### Project 5 – Animated Landing Page *(Coming Soon)*
+### Project 5 – Animated Landing Page 
 
-A complete landing page combining various GSAP techniques to create a polished and interactive browsing experience.
-
-**Status:** 🚧 Coming Soon
 
 
 
