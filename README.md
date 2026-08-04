@@ -125,6 +125,6 @@ A modern, fully responsive travel landing page built with **HTML**, **CSS**, **J
 - Responsive Animation Workflow
 
 
-## Learning Outcome
+### Learning Outcome
 
 By the end of this week, I will be able to create smooth JavaScript-based animations, coordinate multiple animations using timelines, build interactive scroll effects, and apply modern motion design techniques to enhance user experience.
