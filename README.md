@@ -1,5 +1,24 @@
 # Week 5 – GSAP Animations
 
+[Browse the full learning roadmap](https://github.com/akshat12bhardwaj/week-1-).
+
+
+## Week 5 project index
+
+| Exercise | What it demonstrates |
+| --- | --- |
+| [GSAP basics](./prj-1/index.html) | Tests animation timing, transforms and easing. |
+| [Animated hero](./prj-2/index.html) | Sequences entrance animations in a hero section. |
+| [Timeline exercise](./prj-3/index.html) | Contains a GSAP timeline. The existing README marks this exercise as coming soon. |
+| [Landing-page motion exercise](./prj-4/index.html) | Contains a GSAP timeline. The existing README marks this exercise as coming soon. |
+| [Travel landing page](./prj-5/index.html) | Uses GSAP and ScrollTrigger. The original image files are included in the repository. |
+
+Download or clone this week's repository and open the linked HTML file in a browser. Use a local static server if a browser restricts loading an asset.
+
+GSAP is loaded from a CDN, so these pages require network access. The travel page is an exploratory exercise. Open it from a complete checkout to load its original images.
+
+## Original learning notes
+
 This week focuses on learning **GSAP (GreenSock Animation Platform)** to create smooth, engaging, and professional web animations. The projects gradually introduce animation concepts ranging from basic motion to interactive scroll-based experiences.
 
 
@@ -125,6 +144,6 @@ A modern, fully responsive travel landing page built with **HTML**, **CSS**, **J
 - Responsive Animation Workflow
 
 
-### Learning Outcome
+## Learning Outcome
 
 By the end of this week, I will be able to create smooth JavaScript-based animations, coordinate multiple animations using timelines, build interactive scroll effects, and apply modern motion design techniques to enhance user experience.
